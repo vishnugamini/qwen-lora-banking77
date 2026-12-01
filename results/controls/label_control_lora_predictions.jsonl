@@ -1,0 +1,154 @@
+{"text": "I requested a refund, and never received it. What can I do?", "label": "Refund_not_showing_up", "source_index": 1762, "prediction": "Refund_not_showing_up", "correct": true}
+{"text": "Where can I see the refund in my account", "label": "Refund_not_showing_up", "source_index": 1778, "prediction": "Refund_not_showing_up", "correct": true}
+{"text": "How do I activate a card I received?", "label": "activate_my_card", "source_index": 2849, "prediction": "activate_my_card", "correct": true}
+{"text": "What is the activation process on my new card?", "label": "activate_my_card", "source_index": 2869, "prediction": "activate_my_card", "correct": true}
+{"text": "I would like an account for my children, how do I go about doing this?", "label": "age_limit", "source_index": 503, "prediction": "top_up_by_child", "correct": false}
+{"text": "Is there an age minimum?", "label": "age_limit", "source_index": 486, "prediction": "age_limit", "correct": true}
+{"text": "How do I top up? Can I use my apple watch?", "label": "apple_pay_or_google_pay", "source_index": 2989, "prediction": "apple_pay_or_google_pay", "correct": true}
+{"text": "How do I use the top up app with my apple watch?", "label": "apple_pay_or_google_pay", "source_index": 2998, "prediction": "apple_pay_or_google_pay", "correct": true}
+{"text": "What are the ATMs that will accept this card?", "label": "atm_support", "source_index": 1471, "prediction": "atm_support", "correct": true}
+{"text": "Is there places where I can't withdraw money?", "label": "atm_support", "source_index": 1478, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "Is there a limit when using auto top-up?", "label": "automatic_top_up", "source_index": 321, "prediction": "automatic_top_up", "correct": true}
+{"text": "Will it automatically top-up if there isn't much money left?", "label": "automatic_top_up", "source_index": 352, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "I did a transfer to my account but it doesn't show up", "label": "balance_not_updated_after_bank_transfer", "source_index": 2707, "prediction": "top_up_not_recognised", "correct": false}
+{"text": "I need to know the time frame that is typical for a transfer from a UK account. I just made a transfer and it doesn't appear. I want to make sure everything is okay.", "label": "balance_not_updated_after_bank_transfer", "source_index": 2716, "prediction": "top_up_reverted", "correct": false}
+{"text": "Why didn't my balance update after my cash or checque deposit?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_index": 1063, "prediction": "top_up_reverted", "correct": false}
+{"text": "I sent you a cheque couple days ago, nothing happened to my account yet! This is unacceptable, where is my money??", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_index": 1079, "prediction": "top_up_failed", "correct": false}
+{"text": "Can you help with a transfer to an account", "label": "beneficiary_not_allowed", "source_index": 2195, "prediction": "top_up_by_card", "correct": false}
+{"text": "I couldn't make a transfer to a beneficiary!", "label": "beneficiary_not_allowed", "source_index": 2187, "prediction": "beneficiary_not_allowed", "correct": true}
+{"text": "I submitted a transaction to the incorrect account.", "label": "cancel_transfer", "source_index": 705, "prediction": "top_up_failed", "correct": false}
+{"text": "I accidentally made a transaction to the wrong account.", "label": "cancel_transfer", "source_index": 691, "prediction": "top_up_by_card", "correct": false}
+{"text": "What do I do when my card expires?", "label": "card_about_to_expire", "source_index": 2923, "prediction": "card_about_to_expire", "correct": true}
+{"text": "My card is about to expire. What do I need to do?", "label": "card_about_to_expire", "source_index": 2926, "prediction": "card_about_to_expire", "correct": true}
+{"text": "What stores can I sue my card?", "label": "card_acceptance", "source_index": 967, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "Is it acceptable to use my card anywhere?", "label": "card_acceptance", "source_index": 984, "prediction": "card_acceptance", "correct": true}
+{"text": "Is it normal to have to wait over a week for my new card?", "label": "card_arrival", "source_index": 9, "prediction": "top_up_by_card", "correct": false}
+{"text": "Do you know if there is a tracking number for the new card you sent me?", "label": "card_arrival", "source_index": 6, "prediction": "top_up_by_card", "correct": false}
+{"text": "Does delivery to the US take long?", "label": "card_delivery_estimate", "source_index": 290, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "I am waiting for my card to arrive.", "label": "card_delivery_estimate", "source_index": 312, "prediction": "top_up_by_card_not_recognised", "correct": false}
+{"text": "Is there a way to make my old card usable with the app?", "label": "card_linking", "source_index": 71, "prediction": "card_acceptance", "correct": false}
+{"text": "Can I put my old card back into the system? I just found it/", "label": "card_linking", "source_index": 48, "prediction": "reverted_top_up", "correct": false}
+{"text": "My card is broke, what do I do?", "label": "card_not_working", "source_index": 384, "prediction": "virtual_card_not_working", "correct": false}
+{"text": "How do I find out why my card won't work?", "label": "card_not_working", "source_index": 398, "prediction": "virtual_card_not_working", "correct": false}
+{"text": "What fees apply when using a card?", "label": "card_payment_fee_charged", "source_index": 832, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "I have been charged a fee for paying with card", "label": "card_payment_fee_charged", "source_index": 817, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "I think there has been a purchase made that wasn't by me.", "label": "card_payment_not_recognised", "source_index": 1116, "prediction": "top_up_by_card_not_recognised", "correct": false}
+{"text": "Has someone accessed my card there are payments I did not make that are showing up on the app.", "label": "card_payment_not_recognised", "source_index": 1091, "prediction": "top_up_reverted", "correct": false}
+{"text": "Hi, I have been overcharged for my payment last Saturday. I guess exchange rate was wrong.", "label": "card_payment_wrong_exchange_rate", "source_index": 144, "prediction": "wrong_exchange_rate_for_cash_withdrawal", "correct": false}
+{"text": "The exchange rate on my purchase is wrong.", "label": "card_payment_wrong_exchange_rate", "source_index": 124, "prediction": "wrong_exchange_rate_for_cash_withdrawal", "correct": false}
+{"text": "What do I do since the machine swallowed my card. I need one.", "label": "card_swallowed", "source_index": 1923, "prediction": "card_not_working", "correct": false}
+{"text": "I was at an ATM and it swallowed my card.", "label": "card_swallowed", "source_index": 1957, "prediction": "top_up_failed", "correct": false}
+{"text": "What is this charge on my account for a cash withdrawl?", "label": "cash_withdrawal_charge", "source_index": 2883, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "Why did my cash get charged a fee that should not be there.", "label": "cash_withdrawal_charge", "source_index": 2891, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "I didn't get cash from an ATM, but the app says I did", "label": "cash_withdrawal_not_recognised", "source_index": 2723, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "How do I freeze my bank card, as there has been a strange withdrawal?", "label": "cash_withdrawal_not_recognised", "source_index": 2730, "prediction": "top_up_reverted", "correct": false}
+{"text": "I want to choose a different PIN.", "label": "change_pin", "source_index": 2138, "prediction": "change_pin", "correct": true}
+{"text": "My new pin needs to be set.", "label": "change_pin", "source_index": 2137, "prediction": "change_pin", "correct": true}
+{"text": "Can I freeze my card right now?", "label": "compromised_card", "source_index": 1404, "prediction": "top_up_reverted", "correct": false}
+{"text": "I think someone has access to my card numbers that shouldn't.", "label": "compromised_card", "source_index": 1433, "prediction": "compromised_card", "correct": true}
+{"text": "Should i reinstall the payment app?", "label": "contactless_not_working", "source_index": 599, "prediction": "activate_my_card", "correct": false}
+{"text": "I've been unable to pay contactless with my card for over a week now. Is there a way to fix this issue?", "label": "contactless_not_working", "source_index": 566, "prediction": "contactless_not_working", "correct": true}
+{"text": "What countries do you do business in?", "label": "country_support", "source_index": 3077, "prediction": "country_support", "correct": true}
+{"text": "What countries are supported?", "label": "country_support", "source_index": 3043, "prediction": "country_support", "correct": true}
+{"text": "Why did it decline my payment?", "label": "declined_card_payment", "source_index": 1806, "prediction": "declined_card_payment", "correct": true}
+{"text": "Why do you keep declining my payment? I tried several times already with this card and it's just not working", "label": "declined_card_payment", "source_index": 1839, "prediction": "declined_card_payment", "correct": true}
+{"text": "Why didn't the ATM give me my money?", "label": "declined_cash_withdrawal", "source_index": 1589, "prediction": "top_up_reverted", "correct": false}
+{"text": "I attempted to get cash but was declined.", "label": "declined_cash_withdrawal", "source_index": 1581, "prediction": "declined_cash_withdrawal", "correct": true}
+{"text": "When I submit a transfer, it is being declined.  The information I put in has been reviewed.", "label": "declined_transfer", "source_index": 1741, "prediction": "declined_transfer", "correct": true}
+{"text": "Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.", "label": "declined_transfer", "source_index": 1753, "prediction": "declined_transfer", "correct": true}
+{"text": "I didn't make this direct debit transaction", "label": "direct_debit_payment_not_recognised", "source_index": 1508, "prediction": "direct_debit_payment_not_recognised", "correct": true}
+{"text": "Why is there a direct debit payment on my app that is not from me?", "label": "direct_debit_payment_not_recognised", "source_index": 1490, "prediction": "direct_debit_payment_not_recognised", "correct": true}
+{"text": "How many disposable cards can I have?", "label": "disposable_card_limits", "source_index": 1368, "prediction": "disposable_card_limits", "correct": true}
+{"text": "what is the disposable cards limit?", "label": "disposable_card_limits", "source_index": 1365, "prediction": "disposable_card_limits", "correct": true}
+{"text": "What do i have to do to change my name?", "label": "edit_personal_details", "source_index": 1140, "prediction": "edit_personal_details", "correct": true}
+{"text": "My address needs to be revised.", "label": "edit_personal_details", "source_index": 1123, "prediction": "edit_personal_details", "correct": true}
+{"text": "Does it cost anything for exchanges?", "label": "exchange_charge", "source_index": 2797, "prediction": "exchange_charge", "correct": true}
+{"text": "Do you offer a discount on multiple currency exchanges?", "label": "exchange_charge", "source_index": 2777, "prediction": "exchange_charge", "correct": true}
+{"text": "What do you base your exchange rates on?", "label": "exchange_rate", "source_index": 103, "prediction": "exchange_rate", "correct": true}
+{"text": "What are the most current exchange rates?", "label": "exchange_rate", "source_index": 91, "prediction": "exchange_rate", "correct": true}
+{"text": "Can I exchange currencies with my account?", "label": "exchange_via_app", "source_index": 438, "prediction": "exchange_rate_not_showing_up", "correct": false}
+{"text": "Will this app exchange currencies?", "label": "exchange_via_app", "source_index": 404, "prediction": "exchange_rate_not_showing_up", "correct": false}
+{"text": "What is the extra  \u20ac1 fee in my statement", "label": "extra_charge_on_statement", "source_index": 195, "prediction": "extra_charge_on_statement", "correct": true}
+{"text": "What is this $1 charge on my statement?", "label": "extra_charge_on_statement", "source_index": 167, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "Why would a transfer fail?", "label": "failed_transfer", "source_index": 2299, "prediction": "top_up_failed", "correct": false}
+{"text": "My transfer did not seem to work.", "label": "failed_transfer", "source_index": 2311, "prediction": "top_up_failed", "correct": false}
+{"text": "Can you tell me what currency I can have?", "label": "fiat_currency_support", "source_index": 263, "prediction": "fiat_currency_support", "correct": true}
+{"text": "Which country's currency do you support?", "label": "fiat_currency_support", "source_index": 267, "prediction": "supported_cards_and_currencies", "correct": false}
+{"text": "What can you tell me about getting a virtual disposable card?", "label": "get_disposable_virtual_card", "source_index": 2602, "prediction": "get_disposable_virtual_card", "correct": true}
+{"text": "How do disposable cards work?", "label": "get_disposable_virtual_card", "source_index": 2630, "prediction": "get_disposable_virtual_card", "correct": true}
+{"text": "I still don't have my pin.", "label": "get_physical_card", "source_index": 1266, "prediction": "get_physical_card", "correct": true}
+{"text": "What is my card's PIN?", "label": "get_physical_card", "source_index": 1278, "prediction": "get_physical_card", "correct": true}
+{"text": "I need some spare physical cards.", "label": "getting_spare_card", "source_index": 2405, "prediction": "getting_spare_card", "correct": true}
+{"text": "Where can I get a second card?", "label": "getting_spare_card", "source_index": 2422, "prediction": "getting_spare_card", "correct": true}
+{"text": "what is the virtual card", "label": "getting_virtual_card", "source_index": 928, "prediction": "virtual_card_not_working", "correct": false}
+{"text": "I requested a virtual card but it is not showing up. Why?", "label": "getting_virtual_card", "source_index": 925, "prediction": "virtual_card_not_working", "correct": false}
+{"text": "Help.  I have a stolen card!", "label": "lost_or_stolen_card", "source_index": 449, "prediction": "lost_or_stolen_card", "correct": true}
+{"text": "I cannot find my credit card.", "label": "lost_or_stolen_card", "source_index": 476, "prediction": "compromised_card", "correct": false}
+{"text": "lost phone, can i still access account?", "label": "lost_or_stolen_phone", "source_index": 1659, "prediction": "lost_or_stolen_phone", "correct": true}
+{"text": "I've lost track of my phone or someone stole it.", "label": "lost_or_stolen_phone", "source_index": 1646, "prediction": "lost_or_stolen_phone", "correct": true}
+{"text": "If I want a physical card, do I have to pay anything?", "label": "order_physical_card", "source_index": 2514, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "What will I be charged for a physical card?", "label": "order_physical_card", "source_index": 2507, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "I forgot the code to access the app.", "label": "passcode_forgotten", "source_index": 1548, "prediction": "pin_blocked", "correct": false}
+{"text": "I don't have my access code for the app.", "label": "passcode_forgotten", "source_index": 1557, "prediction": "verify_top_up", "correct": false}
+{"text": "My card payment is still pending.", "label": "pending_card_payment", "source_index": 1602, "prediction": "pending_card_payment", "correct": true}
+{"text": "When will my card payment be done pending?", "label": "pending_card_payment", "source_index": 1609, "prediction": "pending_top_up", "correct": false}
+{"text": "My withdrawl is still pending.  Why?", "label": "pending_cash_withdrawal", "source_index": 200, "prediction": "pending_cash_withdrawal", "correct": true}
+{"text": "I tried taking money from the ATM but no money came out, but the transaction is still pending? How is this possible?", "label": "pending_cash_withdrawal", "source_index": 206, "prediction": "pending_cash_withdrawal", "correct": true}
+{"text": "I've already topped up, but I cannot see the funds being available. What happened?", "label": "pending_top_up", "source_index": 647, "prediction": "top_up_failed", "correct": false}
+{"text": "What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending.", "label": "pending_top_up", "source_index": 648, "prediction": "pending_top_up", "correct": true}
+{"text": "How long for money transfer to show?", "label": "pending_transfer", "source_index": 1841, "prediction": "pending_cash_withdrawal", "correct": false}
+{"text": "I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?", "label": "pending_transfer", "source_index": 1861, "prediction": "pending_top_up", "correct": false}
+{"text": "How do I reset my PIN, I can't seem to use my card?", "label": "pin_blocked", "source_index": 527, "prediction": "pin_blocked", "correct": true}
+{"text": "How do I unblock my PIN?", "label": "pin_blocked", "source_index": 554, "prediction": "pin_blocked", "correct": true}
+{"text": "I receive my salary in GBP. Do I need to configure this somehwere?", "label": "receiving_money", "source_index": 2271, "prediction": "receiving_money", "correct": true}
+{"text": "What are the ways for others to transfer me money?", "label": "receiving_money", "source_index": 2256, "prediction": "top_up_by_card", "correct": false}
+{"text": "I want this amount reversed out of my account.", "label": "request_refund", "source_index": 1709, "prediction": "top_up_reverted", "correct": false}
+{"text": "Can you cancel my purchase?", "label": "request_refund", "source_index": 1701, "prediction": "cancel_transfer", "correct": false}
+{"text": "Why has my card payment been reverted?", "label": "reverted_card_payment?", "source_index": 2104, "prediction": "reverted_card_payment?", "correct": true}
+{"text": "I made a payment but the app reverted the payment.", "label": "reverted_card_payment?", "source_index": 2085, "prediction": "top_up_reverted", "correct": false}
+{"text": "I have 1 other US card.  Can you take that?", "label": "supported_cards_and_currencies", "source_index": 882, "prediction": "top_up_by_card", "correct": false}
+{"text": "What kind of currencies can I use to add money?", "label": "supported_cards_and_currencies", "source_index": 885, "prediction": "supported_cards_and_currencies", "correct": true}
+{"text": "This company is terrible! Can you delete my account?", "label": "terminate_account", "source_index": 1893, "prediction": "terminate_account", "correct": true}
+{"text": "I am sick of this damn company and want to close out my account.", "label": "terminate_account", "source_index": 1905, "prediction": "terminate_account", "correct": true}
+{"text": "Will you deal with SWIFT transfers?", "label": "top_up_by_bank_transfer_charge", "source_index": 612, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "What us the fee to transfer money from my bank?", "label": "top_up_by_bank_transfer_charge", "source_index": 636, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "Does topping up my card have a fee?", "label": "top_up_by_card_charge", "source_index": 2825, "prediction": "top_up_by_card_charge", "correct": true}
+{"text": "What fee is included if I top up by card?", "label": "top_up_by_card_charge", "source_index": 2816, "prediction": "top_up_by_card_charge", "correct": true}
+{"text": "Can I submit a check or cash payment?", "label": "top_up_by_cash_or_cheque", "source_index": 2478, "prediction": "top_up_by_cash_or_cheque", "correct": true}
+{"text": "How can I top-up my card?", "label": "top_up_by_cash_or_cheque", "source_index": 2477, "prediction": "top_up_by_card", "correct": false}
+{"text": "My top-up failed, WHY?", "label": "top_up_failed", "source_index": 2666, "prediction": "top_up_failed", "correct": true}
+{"text": "The app denied my top-up", "label": "top_up_failed", "source_index": 2660, "prediction": "top_up_reverted", "correct": false}
+{"text": "Is there a maximum amount of top-ups?", "label": "top_up_limits", "source_index": 745, "prediction": "top_up_limits", "correct": true}
+{"text": "Is there a limit on top-ups?", "label": "top_up_limits", "source_index": 742, "prediction": "top_up_limits", "correct": true}
+{"text": "My top-up showed as complete, but it's no longer there! What's going on here?", "label": "top_up_reverted", "source_index": 1003, "prediction": "top_up_reverted", "correct": true}
+{"text": "Can you tell me if my top-up has been cancelled?", "label": "top_up_reverted", "source_index": 1011, "prediction": "top_up_reverted", "correct": true}
+{"text": "Who can top up my accounts?", "label": "topping_up_by_card", "source_index": 1354, "prediction": "top_up_by_card", "correct": false}
+{"text": "Where's the money that got charged to my card? It's not showing up in my account balance", "label": "topping_up_by_card", "source_index": 1331, "prediction": "top_up_reverted", "correct": false}
+{"text": "It appears that I am being double charged for some items that I have purchased this past week.  Please review and correct.", "label": "transaction_charged_twice", "source_index": 1972, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "I would like to know why I was charged twice for my purchase.", "label": "transaction_charged_twice", "source_index": 1963, "prediction": "transaction_charged_twice", "correct": true}
+{"text": "Hi,  Please help me, as i have transferred some amount but receiver did not get the same amount. He received a bit less. Due to this again i need to transfer the difference.   I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.", "label": "transfer_fee_charged", "source_index": 2214, "prediction": "transfer_fee_charged", "correct": true}
+{"text": "I'm not sure why I was charged an extra fee for transferring funds.", "label": "transfer_fee_charged", "source_index": 2219, "prediction": "top_up_by_card_charge", "correct": false}
+{"text": "What are the steps I follow to transfer money into my account?", "label": "transfer_into_account", "source_index": 2334, "prediction": "top_up_by_card", "correct": false}
+{"text": "I would like to use the bank transfer feature, but I can't find it. Can you please give me the details?", "label": "transfer_into_account", "source_index": 2342, "prediction": "top_up_by_card", "correct": false}
+{"text": "transaction failed?", "label": "transfer_not_received_by_recipient", "source_index": 852, "prediction": "top_up_failed", "correct": false}
+{"text": "I just finished sending money, but it's not logging on the recipient side.", "label": "transfer_not_received_by_recipient", "source_index": 853, "prediction": "top_up_failed", "correct": false}
+{"text": "What is the time frame for a transfer from the US?", "label": "transfer_timing", "source_index": 2064, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "If I need to do a quick transfer from China, how long should I expect the transfer to take?", "label": "transfer_timing", "source_index": 2054, "prediction": "top_up_by_cash_or_cheque", "correct": false}
+{"text": "I am having trouble verifying my identity.", "label": "unable_to_verify_identity", "source_index": 1203, "prediction": "unable_to_verify_identity", "correct": true}
+{"text": "I a having trouble proving my identity", "label": "unable_to_verify_identity", "source_index": 1229, "prediction": "unable_to_verify_top_up", "correct": false}
+{"text": "What do I need to show who I am?", "label": "verify_my_identity", "source_index": 3032, "prediction": "verify_top_up", "correct": false}
+{"text": "How can I verify my indentity?", "label": "verify_my_identity", "source_index": 3003, "prediction": "verify_my_identity", "correct": true}
+{"text": "I need to verify my source of funds", "label": "verify_source_of_funds", "source_index": 2006, "prediction": "verify_source_of_funds", "correct": true}
+{"text": "I want information about the source of funds.", "label": "verify_source_of_funds", "source_index": 2001, "prediction": "verify_source_of_funds", "correct": true}
+{"text": "It wants me to verify the top up. Why?", "label": "verify_top_up", "source_index": 2361, "prediction": "verify_top_up", "correct": true}
+{"text": "How do I verify a top-up?", "label": "verify_top_up", "source_index": 2394, "prediction": "verify_top_up", "correct": true}
+{"text": "virtual card is not working for me", "label": "virtual_card_not_working", "source_index": 2559, "prediction": "virtual_card_not_working", "correct": true}
+{"text": "Payments from my disposable virtual card don't work", "label": "virtual_card_not_working", "source_index": 2552, "prediction": "virtual_card_not_working", "correct": true}
+{"text": "I would rather the Mastercard.", "label": "visa_or_mastercard", "source_index": 1312, "prediction": "visa_or_mastercard", "correct": true}
+{"text": "Can you give me a visa?", "label": "visa_or_mastercard", "source_index": 1287, "prediction": "visa_or_mastercard", "correct": true}
+{"text": "Do I have to verify my identity?", "label": "why_verify_identity", "source_index": 1197, "prediction": "verify_top_up", "correct": false}
+{"text": "Can i make transactions before identity verification is complete?", "label": "why_verify_identity", "source_index": 1182, "prediction": "verify_top_up", "correct": false}
+{"text": "Why did I only get $20 when I tried to get $100", "label": "wrong_amount_of_cash_received", "source_index": 776, "prediction": "wrong_exchange_rate_for_cash_withdrawal", "correct": false}
+{"text": "Why did I not get all the cash I asked for?", "label": "wrong_amount_of_cash_received", "source_index": 774, "prediction": "wrong_amount_of_cash_received", "correct": true}
+{"text": "Why is the exchange rate wrong for my international withdrawal?", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_index": 2568, "prediction": "wrong_exchange_rate_for_cash_withdrawal", "correct": true}
+{"text": "The exchange rate for my withdrawal isn't correct and doesn't match the actual exchange rate.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_index": 2588, "prediction": "wrong_exchange_rate_for_cash_withdrawal", "correct": true}

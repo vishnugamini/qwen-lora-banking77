@@ -1,0 +1,21 @@
+{
+  "seed": 43,
+  "sampling": "Two randomly chosen official test examples per intent; fixed paired sample",
+  "label_inventory_supplied": true,
+  "decoding": "greedy, max 24 new tokens, exact match after strip",
+  "results": {
+    "baseline": {
+      "n": 154,
+      "correct": 40,
+      "accuracy": 0.2597402597402597,
+      "invalid_labels": 49
+    },
+    "lora": {
+      "n": 154,
+      "correct": 79,
+      "accuracy": 0.512987012987013,
+      "invalid_labels": 18
+    }
+  },
+  "gain_percentage_points": 25.324675324675326
+}

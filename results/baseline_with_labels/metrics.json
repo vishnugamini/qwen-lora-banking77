@@ -1,0 +1,147 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "adapter_loaded": false,
+  "test_split": "all 3,080 official BANKING77 test messages",
+  "n": 3080,
+  "correct": 707,
+  "accuracy": 0.22954545454545455,
+  "invalid_label_count": 1029,
+  "valid_but_wrong_count": 1344,
+  "labels_supplied": 77,
+  "thinking": false,
+  "decoding": "greedy",
+  "max_new_tokens": 24,
+  "scoring": "exact match after stripping surrounding whitespace; no answer repair",
+  "prompt_file": "baseline_all_labels_prompt.txt",
+  "prompt_tokens_this_session": {
+    "min": 430,
+    "max": 506
+  },
+  "elapsed_seconds_this_session": 710.2957758903503,
+  "per_class_accuracy": {
+    "Refund_not_showing_up": 0.0,
+    "activate_my_card": 0.875,
+    "age_limit": 0.275,
+    "apple_pay_or_google_pay": 0.15,
+    "atm_support": 0.225,
+    "automatic_top_up": 0.0,
+    "balance_not_updated_after_bank_transfer": 0.175,
+    "balance_not_updated_after_cheque_or_cash_deposit": 0.1,
+    "beneficiary_not_allowed": 0.05,
+    "cancel_transfer": 0.6,
+    "card_about_to_expire": 0.0,
+    "card_acceptance": 0.125,
+    "card_arrival": 0.1,
+    "card_delivery_estimate": 0.1,
+    "card_linking": 0.0,
+    "card_not_working": 0.3,
+    "card_payment_fee_charged": 0.325,
+    "card_payment_not_recognised": 0.025,
+    "card_payment_wrong_exchange_rate": 0.125,
+    "card_swallowed": 0.075,
+    "cash_withdrawal_charge": 0.075,
+    "cash_withdrawal_not_recognised": 0.05,
+    "change_pin": 0.225,
+    "compromised_card": 0.025,
+    "contactless_not_working": 0.9,
+    "country_support": 0.05,
+    "declined_card_payment": 0.475,
+    "declined_cash_withdrawal": 0.15,
+    "declined_transfer": 0.625,
+    "direct_debit_payment_not_recognised": 0.45,
+    "disposable_card_limits": 0.5,
+    "edit_personal_details": 0.075,
+    "exchange_charge": 0.05,
+    "exchange_rate": 0.775,
+    "exchange_via_app": 0.0,
+    "extra_charge_on_statement": 0.075,
+    "failed_transfer": 0.025,
+    "fiat_currency_support": 0.05,
+    "get_disposable_virtual_card": 0.025,
+    "get_physical_card": 0.0,
+    "getting_spare_card": 0.0,
+    "getting_virtual_card": 0.0,
+    "lost_or_stolen_card": 0.325,
+    "lost_or_stolen_phone": 0.375,
+    "order_physical_card": 0.075,
+    "passcode_forgotten": 0.15,
+    "pending_card_payment": 0.5,
+    "pending_cash_withdrawal": 0.45,
+    "pending_top_up": 0.2,
+    "pending_transfer": 0.825,
+    "pin_blocked": 0.375,
+    "receiving_money": 0.075,
+    "request_refund": 0.0,
+    "reverted_card_payment?": 0.325,
+    "supported_cards_and_currencies": 0.35,
+    "terminate_account": 0.075,
+    "top_up_by_bank_transfer_charge": 0.025,
+    "top_up_by_card_charge": 0.05,
+    "top_up_by_cash_or_cheque": 0.5,
+    "top_up_failed": 0.025,
+    "top_up_limits": 0.725,
+    "top_up_reverted": 0.0,
+    "topping_up_by_card": 0.0,
+    "transaction_charged_twice": 0.1,
+    "transfer_fee_charged": 0.25,
+    "transfer_into_account": 0.45,
+    "transfer_not_received_by_recipient": 0.1,
+    "transfer_timing": 0.2,
+    "unable_to_verify_identity": 0.0,
+    "verify_my_identity": 0.975,
+    "verify_source_of_funds": 0.375,
+    "verify_top_up": 0.6,
+    "virtual_card_not_working": 0.225,
+    "visa_or_mastercard": 0.55,
+    "why_verify_identity": 0.15,
+    "wrong_amount_of_cash_received": 0.0,
+    "wrong_exchange_rate_for_cash_withdrawal": 0.05
+  },
+  "most_common_invalid_outputs": [
+    [
+      "banking77",
+      384
+    ],
+    [
+      "reverted_card_payment",
+      185
+    ],
+    [
+      "refund_not_showing_up",
+      71
+    ],
+    [
+      "top_up_by_card",
+      64
+    ],
+    [
+      "linking_card",
+      19
+    ],
+    [
+      "auto_top_up",
+      17
+    ],
+    [
+      "disposable_virtual_card",
+      15
+    ],
+    [
+      "bank_transfer",
+      12
+    ],
+    [
+      "exchange_currency",
+      11
+    ],
+    [
+      "blocked_card_payment",
+      9
+    ]
+  ],
+  "name": "baseline_with_labels",
+  "rank": null,
+  "scale": null,
+  "labels_in_prompt": true,
+  "total_epochs": 0
+}

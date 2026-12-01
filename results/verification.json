@@ -1,0 +1,8 @@
+{
+  "verified_full_test_runs": 8,
+  "messages_per_run": 3080,
+  "matching_messages_and_labels": true,
+  "counts_rescored": true,
+  "no_train_text_overlap_with_heldout": true,
+  "note": "Computed from published records; not a rerun of model inference."
+}

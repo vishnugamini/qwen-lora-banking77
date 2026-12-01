@@ -1,0 +1,2 @@
+Classify the banking customer message into its BANKING77 intent. Return only the exact intent label, with no explanation.
+Message: {customer_message}

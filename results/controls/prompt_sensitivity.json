@@ -1,0 +1,8 @@
+{
+  "n": 154,
+  "short_prompt_baseline_accuracy": 0.0,
+  "short_prompt_lora_accuracy": 0.8246753246753247,
+  "labels_supplied_baseline_accuracy": 0.2597402597402597,
+  "labels_supplied_lora_accuracy": 0.512987012987013,
+  "same_examples_verified": true
+}

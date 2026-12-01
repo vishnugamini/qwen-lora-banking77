@@ -1,0 +1,33 @@
+{
+  "repository": "Qwen/Qwen3-0.6B",
+  "download_metadata_commit_and_etag": {
+    "model.safetensors": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+    ],
+    "tokenizer_config.json": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "417d038a63fa3de29cfde265caedae14d1a58d92"
+    ],
+    "config.json": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "f5c3703b78ae2a478ae15b247e9f855e0ce2107b"
+    ],
+    "merges.txt": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+    ],
+    "tokenizer.json": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    ],
+    "generation_config.json": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+    ],
+    "vocab.json": [
+      "c1899de289a04d12100db370d81485cdf75e47ca",
+      "4783fe10ac3adce15ac8f358ef5462739852c569"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "rank8_with_labels",
+  "model": "Qwen/Qwen3-0.6B",
+  "rank": 8,
+  "scale": 2.0,
+  "equivalent_alpha": 16,
+  "labels_in_prompt": true,
+  "prompt": "Allowed intent labels:\nRefund_not_showing_up\nactivate_my_card\nage_limit\napple_pay_or_google_pay\natm_support\nautomatic_top_up\nbalance_not_updated_after_bank_transfer\nbalance_not_updated_after_cheque_or_cash_deposit\nbeneficiary_not_allowed\ncancel_transfer\ncard_about_to_expire\ncard_acceptance\ncard_arrival\ncard_delivery_estimate\ncard_linking\ncard_not_working\ncard_payment_fee_charged\ncard_payment_not_recognised\ncard_payment_wrong_exchange_rate\ncard_swallowed\ncash_withdrawal_charge\ncash_withdrawal_not_recognised\nchange_pin\ncompromised_card\ncontactless_not_working\ncountry_support\ndeclined_card_payment\ndeclined_cash_withdrawal\ndeclined_transfer\ndirect_debit_payment_not_recognised\ndisposable_card_limits\nedit_personal_details\nexchange_charge\nexchange_rate\nexchange_via_app\nextra_charge_on_statement\nfailed_transfer\nfiat_currency_support\nget_disposable_virtual_card\nget_physical_card\ngetting_spare_card\ngetting_virtual_card\nlost_or_stolen_card\nlost_or_stolen_phone\norder_physical_card\npasscode_forgotten\npending_card_payment\npending_cash_withdrawal\npending_top_up\npending_transfer\npin_blocked\nreceiving_money\nrequest_refund\nreverted_card_payment?\nsupported_cards_and_currencies\nterminate_account\ntop_up_by_bank_transfer_charge\ntop_up_by_card_charge\ntop_up_by_cash_or_cheque\ntop_up_failed\ntop_up_limits\ntop_up_reverted\ntopping_up_by_card\ntransaction_charged_twice\ntransfer_fee_charged\ntransfer_into_account\ntransfer_not_received_by_recipient\ntransfer_timing\nunable_to_verify_identity\nverify_my_identity\nverify_source_of_funds\nverify_top_up\nvirtual_card_not_working\nvisa_or_mastercard\nwhy_verify_identity\nwrong_amount_of_cash_received\nwrong_exchange_rate_for_cash_withdrawal\n\nClassify the banking customer message into its BANKING77 intent. Return only the exact intent label, with no explanation.\nMessage: ",
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 4,
+  "optimizer_steps": 1230,
+  "learning_rate": 0.0002,
+  "optimizer": "AdamW",
+  "max_sequence_cap": 640,
+  "actual_longest_sequence": 523,
+  "answer_width": 10,
+  "base_parameters": 596049920,
+  "trainable_parameters": 1146880,
+  "split_counts": {
+    "train": 2457,
+    "valid": 616,
+    "test": 3080
+  },
+  "data_sha256": {
+    "train": "f989f28d1a3b367515b02f5fa0c7de7a5d4b1454c141e9300097fb30a316e379",
+    "valid": "27c525a064a74f5145e5e5cbf7d4ebaa80391a899b85994b4dfc032ec21ad38e",
+    "test": "ffcd2ad786edfddf705644c28ce35744a756aed1f97b8756a37720049b972573"
+  },
+  "thinking": false,
+  "generation": "greedy, 24 new tokens; exact match after whitespace stripping",
+  "loss": "answer and end-token CE, vocabulary projection only at supervised positions",
+  "device": {
+    "device_name": "Apple M4",
+    "max_recommended_working_set_size": 12713115648,
+    "memory_size": 17179869184,
+    "architecture": "applegpu_g16g",
+    "max_buffer_length": 9534832640,
+    "resource_limit": 499000
+  }
+}

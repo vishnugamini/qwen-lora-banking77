@@ -1,0 +1,30 @@
+{
+  "name": "jev_out_of_box",
+  "model": "jev-1.14.0",
+  "concurrency": 64,
+  "n": 3080,
+  "correct": 2448,
+  "accuracy": 0.7948051948051948,
+  "wall_seconds": 7.207582334056497,
+  "pipeline_wall_seconds_including_prediction_write": 7.3209462920203805,
+  "messages_per_second": 427.327758081474,
+  "mean_request_seconds": 0.1417616272737898,
+  "median_request_seconds": 0.12263093801448122,
+  "p95_request_seconds": 0.26198575005400926,
+  "error_events": {},
+  "usage": {
+    "input_tokens": 3202050,
+    "output_tokens": 2551107
+  },
+  "pooled_connections": true,
+  "rank": null,
+  "scale": null,
+  "total_epochs": 0,
+  "labels_in_prompt": true,
+  "invalid_label_count": 0,
+  "total_inference_seconds": 7.3209462920203805,
+  "task_fine_tuning": false,
+  "few_shot_examples": 0,
+  "label_descriptions": false,
+  "timing_method": "Elapsed wall time includes client construction, cold connection establishment, all responses, validation and writing predictions."
+}

@@ -1,0 +1,21 @@
+{
+  "test_messages": 3080,
+  "qwen_rank8_with_labels": {
+    "accuracy": 0.849025974025974,
+    "correct": 2615,
+    "training": "2 epochs, 2,457 examples",
+    "hardware": "Apple M4, 16 GB",
+    "estimated_test_wall_seconds": 660.1215393543243,
+    "timing_source": "Original prediction file creation-to-final-write timestamps; inference was not separately instrumented",
+    "completion_batch_size": 8,
+    "prefill_batch_size": 4
+  },
+  "jev_out_of_box": {
+    "total_seconds": 7.3209462920203805,
+    "concurrency": 64,
+    "mean_request_seconds": 0.1417616272737898,
+    "source": "results/jev_out_of_box/metrics.json",
+    "timing_type": "directly measured"
+  },
+  "deployment_note": "Qwen ran locally on Apple M4; Jev used its hosted API."
+}
